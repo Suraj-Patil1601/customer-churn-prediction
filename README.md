@@ -31,3 +31,6 @@ Install the required libraries:
 Run the application:
 
 `streamlit run app.py`
+
+Live App:
+[Customer Churn Prediction System](https://customer-churn-prediction-vrdfsnvv252cptekgupbtn.streamlit.app/)
